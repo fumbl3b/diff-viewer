@@ -1,0 +1,162 @@
+% Resume in Latex
+% Modified for Android Development roles – assertive revision
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{{\Large Harry Winkler}} & Email : {harry@fumblebee.site}\\
+  {linkedin.com/in/harry-winkler} & Mobile : +1-484-620-6919 \\
+\end{tabular*}
+
+\section{Summary}
+  Forward\textendash thinking \textbf{Software Engineer} who spearheads the design, delivery, and scale\textendash up of high\textendash impact Android and full\textendash stack products. Adept at turning fuzzy requirements into business\textendash critical features, hardening code for production, and coaching teammates to ship with confidence. Fluent in Kotlin, Java, TypeScript, and Python; battle\textendash tested with AWS, Docker, and CI/CD. Thrives in fast, highly\textendash collaborative Agile squads.
+
+\section{Skills}
+  \resumeItemListStart
+    \resumeItem{Programming}{Kotlin, Java, XML, JavaScript (ES6+), TypeScript, Python, Bash, C\#, Swift}
+    \resumeItem{Frameworks}{Android SDK (Jetpack \& Compose), Spring Boot, React, Node, Next, Express, Django}
+    \resumeItem{Infrastructure}{AWS, Kubernetes, Docker, Terraform, Vercel, Heroku}
+    \resumeItem{Data}{PostgreSQL, Oracle, MongoDB, Redis, GraphQL}
+    \resumeItem{Tooling}{Git, GitHub Actions, Jenkins, SonarQube, JIRA, Figma, Postman, Crashlytics}
+    \resumeItem{Testing}{JUnit, Espresso, Mockito, Cypress, Detox, Pact}
+  \resumeItemListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Kaiser Permanente}{Oakland, CA}
+      {Sr. Android Developer}{Jun 2024 -- Present}
+      \resumeItemListStart
+        \item{Architected modular scheduling interfaces with \textbf{Jetpack Compose} \& \textbf{StateFlow}, empowering \textbf{1.2K+ clinicians} to manage rounds, breaks, and on\textendash call coverage in real time.}
+        \item{Integrated \textbf{Firebase Cloud Messaging} to broadcast critical schedule changes with sub\textendash 2\textendash second latency during incidents.}
+        \item{Secured REST communication with \textbf{Retrofit2} \& \textbf{Moshi}, encrypting PHI exchanged with internal EHR services.}
+        \item{Implemented \textbf{offline\textendash first} workflows via Room and DAO, guaranteeing 100\% data capture during network outages.}
+        \item{Enforced HIPAA compliance through \textbf{EncryptedSharedPreferences} and \textbf{BiometricPrompt}.}
+        \item{Automated background sync using WorkManager, cutting missed round notifications by \textbf{28\%}.}
+        \item{Partnered with iOS to define cross\textendash platform models, eliminating all serialization mismatches.}
+        \item{Reduced median app cold\textendash start time \textbf{35\%} with Dagger\textendash Hilt lazy injection and resource trimming.}
+        \item{Championed GitHub Actions CI/CD, shrinking release lead time from 2 days to 4 hours.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {JP Morgan Chase \& Co.}{Wilmington, DE}
+      {Software Engineer II, Reference Data}{Aug 2023 -- Jun 2024}
+      \resumeItemListStart
+        \item{Owned and scaled \textbf{20+ reference\textendash data microservices}, sustaining 99.99\% uptime for downstream trading platforms.}
+        \item{Modernized legacy Java stack to \textbf{Spring Boot 3}, boosting throughput \textbf{40\%} and slashing cold starts.}
+        \item{Led greenfield React overhaul, elevating user task completion \textbf{18\%}.}
+        \item{Authored 250+ unit and integration tests, raising coverage from 62\% to 91\%.}
+        \item{Facilitated Agile rituals and backlog triage, accelerating sprint velocity \textbf{15\%}.}
+        \item{Liaised with stakeholders across three LOBs to prioritize features and unblock releases.}
+        \item{Hardened CI pipeline with SonarQube and OWASP checks, blocking 100+ vulnerabilities pre\textendash prod.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Wells Fargo}{San Francisco, CA / Remote}
+      {Android Developer}{Dec 2021 -- Jul 2023}
+      \resumeItemListStart
+        \item{Re\textendash platformed flagship Android banking app from Java/WebView to 100\% native Kotlin, raising crash\textendash free sessions from 97.3\% to 99.4\%.}
+        \item{Monitored performance and crash trends for 10M+ users via Crashlytics and Grafana, driving data\textendash backed fixes.}
+        \item{Integrated device contacts and Zelle API, boosting peer\textendash to\textendash peer transfers \textbf{12\%}.}
+        \item{Implemented deep\textendash link driven \textit{Guided Account Set\textendash Up}, lifting funnel completion \textbf{21\%}.}
+        \item{Launched \textbf{LifeSync} financial\textendash planning dashboard; attracted 500K MAUs in first quarter.}
+        \item{Optimized Gradle build and CI pipeline, shaving \textbf{4 minutes} off each build.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Rave Business Systems}{Philadelphia, PA}
+      {Android Developer}{Aug 2021 -- Dec 2021}
+      \resumeItemListStart
+        \item{Delivered three client apps using Kotlin and React Native against aggressive 4\textendash week timelines.}
+        \item{Implemented Jetpack architecture components (Compose, ViewModel, DataStore, Navigation), cutting boilerplate 35\%.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Pathrise}{New York, NY / Remote}
+      {Software Engineer}{May 2021 -- Aug 2021}
+      \resumeItemListStart
+        \item{Engineered and shipped scalable web apps with React, Node, and MongoDB, decreasing page load time 40\%.}
+        \item{Transformed ambiguous business requirements into groomed user stories and technical specs.}
+        \item{Strengthened system reliability by refactoring legacy code and instituting error budgets.}
+        \item{Documented and versioned REST APIs, enabling _zero\textendash downtime_ deploys for new clients.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {La Colombe Coffee Roasters}{Philadelphia, PA / Chicago, IL}
+      {Data Developer \& QA Lead}{2014 -- 2019}
+      \resumeItemListStart
+        \item{Built end\textendash to\textendash end data platform integrating quality metrics from \textbf{30+ cafes}, unlocking real\textendash time insights for roast adjustments.}
+        \item{Automated ETL pipelines that cut manual data wrangling from days to minutes.}
+        \item{Authored interactive dashboards adopted by exec team to steer sourcing and production strategy.}
+        \item{Managed Chicago roasting operation, meeting daily production targets while sustaining top\textendash tier cupping scores.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Thinkful}{Full Stack Software Engineering Certificate}{2021}
+    \resumeSubItem{Temple University}{Computer Science and Mathematics}{2015}
+    \resumeSubItem{Washington University in St. Louis}{Art History}{2009 -- 2010}
+  \resumeSubHeadingListEnd
+
+\end{document}

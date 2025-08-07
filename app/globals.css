@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  
+  body {
+    @apply font-mono text-slate-800 bg-slate-50;
+  }
+}
+
+@layer components {
+  .diff-line {
+    @apply px-4 py-1 border-l-4 font-mono text-sm leading-relaxed;
+  }
+  
+  .diff-line-addition {
+    @apply border-addition-500 bg-addition-50 text-addition-700;
+  }
+  
+  .diff-line-deletion {
+    @apply border-deletion-500 bg-deletion-50 text-deletion-700;
+  }
+  
+  .diff-line-unchanged {
+    @apply border-slate-200 bg-white text-slate-600;
+  }
+  
+  .diff-line-number {
+    @apply inline-block w-12 text-right pr-4 text-slate-400 select-none;
+  }
+}
